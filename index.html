@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>SITP Kennedy</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Rutas SITP en la localidad de Kennedy</h1>
+
+<div class="mapa-container">
+
+<img id="mapa" class="foto" src="kennedy.jpg" alt="Mapa Kennedy">it
+
+<button class="toggle-btn" onclick="cambiarMapa()">Cambiar mapa</button>
+
+</div>
+
+<div class="content-wrapper">
+    <div class="info-area">
+        <button class="accordion">Información y Análisis SITP Kennedy</button>
+
+        <div class="panel">
+     
+<h3>Información General </h3>
+
+<p>Localidad: Kennedy</p>
+
+<a href="https://es.wikipedia.org/wiki/Kennedy_(Bogot%C3%A1)" target="_blank">
+    Ver información en Wikipedia
+</a>
+
+<h3>Rutas SITP</h3>
+
+<ul>
+
+<li><a href="https://buscador-rutas.transmilenio.gov.co/rutas/2468/8-1/TransMilenio/Banderas" target="_blank">Ruta 8-1</a></li>
+<li><a href="https://buscador-rutas.transmilenio.gov.co/rutas/3949/8-2/TransMilenio/Banderas" target="_blank">Ruta 8-2</a></li>
+<li><a href="https://buscador-rutas.transmilenio.gov.co/rutas/2497/8-5/TransMilenio/Banderas" target="_blank">Ruta 8-5</a></li>
+<li><a href="https://buscador-rutas.transmilenio.gov.co/rutas/2589/8-6/TransMilenio/Banderas" target="_blank">Ruta 8-6</a></li>
+<li><a href="https://buscador-rutas.transmilenio.gov.co/rutas/2646/9-4/TransMilenio/Portal%20Américas" target="_blank">Ruta 9-4</a></li>
+
+</ul>
+
+<h3>Análisis de rutas</h3>
+
+<p>Seleccione 2 rutas para calcular la distancia entre los ultimos paraderos de cada ruta:</p>
+
+<label><input type="checkbox" value="8-1"> Ruta 8-1</label><br>
+<label><input type="checkbox" value="8-2"> Ruta 8-2</label><br>
+<label><input type="checkbox" value="8-5"> Ruta 8-5</label><br>
+<label><input type="checkbox" value="8-6"> Ruta 8-6</label><br>
+<label><input type="checkbox" value="9-4"> Ruta 9-4</label><br>
+<br>
+    <button onclick="analisis()">Análisis</button>
+
+    <p id="resultado"></p>
+    </div>
+  </div>
+  <div class="notificaciones">
+
+    <h3>Notificaciones</h3>
+
+    <div class="mensaje">
+        No hay notificaciones nuevas.
+    </div>
+  
+  </div>
+</div>
+
+<script src="script.js"></script>
+  
+</body>
+
+</html>
